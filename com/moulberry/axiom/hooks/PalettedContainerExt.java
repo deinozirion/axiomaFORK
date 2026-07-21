@@ -1,0 +1,13 @@
+package com.moulberry.axiom.hooks;
+
+public interface PalettedContainerExt {
+  void axiom$lock();
+  
+  void axiom$unlock();
+}
+
+
+/* Location:              D:\Program Files (x86)\MultiMC\instances\1.21.4\.minecraft\mods\Axiom-5.0.1-for-MC1.21.4.jar!\com\moulberry\axiom\hooks\PalettedContainerExt.class
+ * Java compiler version: 17 (61.0)
+ * JD-Core Version:       1.1.3
+ */

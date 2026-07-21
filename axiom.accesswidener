@@ -1,0 +1,57 @@
+accessWidener	v1	intermediary
+accessible	class	net/minecraft/class_3227$class_3901
+accessible	field	net/minecraft/class_2841	field_34560	Lnet/minecraft/class_2841$class_6561;
+accessible	class	net/minecraft/class_2841$class_6561
+accessible	field	net/minecraft/class_2814	field_12822	I
+accessible	field	net/minecraft/class_2637	field_26345	Lnet/minecraft/class_4076;
+accessible	method	net/minecraft/class_638	method_41925	()Lnet/minecraft/class_7202;
+accessible	method	net/minecraft/class_2818	method_31723	(Lnet/minecraft/class_2586;)V
+accessible	method	net/minecraft/class_2843	method_12351	(Lnet/minecraft/class_2680;Lnet/minecraft/class_2350;Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;Lnet/minecraft/class_2338;)Lnet/minecraft/class_2680;
+accessible	field	net/minecraft/class_2533	field_42779	Lnet/minecraft/class_8177;
+accessible	field	net/minecraft/class_2323	field_42757	Lnet/minecraft/class_8177;
+accessible	field	net/minecraft/class_2231	field_42726	Lnet/minecraft/class_8177;
+accessible	field	net/minecraft/class_2510	field_11579	Lnet/minecraft/class_2248;
+accessible	field	net/minecraft/class_1743	field_7898	Ljava/util/Map;
+accessible	field	net/minecraft/class_1078	field_5330	Ljava/util/Map;
+accessible	field	net/minecraft/class_761	field_4112	Lnet/minecraft/class_769;
+accessible	field	net/minecraft/class_1041	field_5182	I
+accessible	field	net/minecraft/class_1041	field_5197	I
+accessible	field	net/minecraft/class_1041	field_5181	I
+accessible	field	net/minecraft/class_1041	field_5196	I
+accessible	field	net/minecraft/class_8113	field_42401	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42402	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42403	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42367	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42368	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42369	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42370	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42371	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42372	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42373	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42374	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113	field_42375	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8122	field_42423	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8122	field_42424	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8115	field_42416	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8123	field_42435	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8123	field_42436	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8123	field_42437	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8123	field_42438	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_8113$class_8123	field_42439	Lnet/minecraft/class_2940;
+accessible	field	net/minecraft/class_2591	field_19315	Ljava/util/Set;
+accessible	field	net/minecraft/class_7764	field_40540	[Lnet/minecraft/class_1011;
+accessible	field	net/minecraft/class_31	field_25030	Lnet/minecraft/class_1940;
+accessible	class	net/minecraft/class_1921$class_4688
+accessible	field	net/minecraft/class_2758	field_37655	I
+accessible	field	net/minecraft/class_2758	field_37656	I
+accessible	field	net/minecraft/class_1928$class_4314	field_19416	Ljava/util/function/BiConsumer;
+mutable	field	net/minecraft/class_1928$class_4314	field_19416	Ljava/util/function/BiConsumer;
+accessible	field	net/minecraft/server/MinecraftServer	field_23784	Lnet/minecraft/class_32$class_5143;
+accessible	field	net/minecraft/class_304	field_1655	Lnet/minecraft/class_3675$class_306;
+accessible	method	net/minecraft/class_3499$class_5162	<init>	(Ljava/util/List;)V
+accessible	method	net/minecraft/class_796	method_3467	([I)Lnet/minecraft/class_2350;
+accessible	field	net/minecraft/class_287	field_1554	I
+accessible	field	net/minecraft/class_287	field_52073	Lnet/minecraft/class_293$class_5596;
+accessible	field	net/minecraft/class_287	field_1565	Lnet/minecraft/class_293;
+accessible	method	net/minecraft/class_332	submitBlit	(Lcom/mojang/blaze3d/pipeline/RenderPipeline;Lcom/mojang/blaze3d/textures/GpuTextureView;IIIIFFFFI)V
+accessible	field	net/minecraft/class_332	deferredTooltip	Ljava/lang/Runnable;

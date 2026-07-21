@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/META-INF/maven/org.luaj/luaj-jse/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/org.luaj/luaj-core/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/org.antlr/antlr4-runtime/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/org.slf4j/slf4j-api/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.jhlabs/filters/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.ezylang/EvalEx/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.mortennobel/java-image-scaling/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/org.apache.bcel/bcel/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.harium.storage/kdtree/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/io.leangen.geantyref/geantyref/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.google.errorprone/error_prone_annotations/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.github.quickhull3d/quickhull3d/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-core/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-databind/pom.xml" />
+        <option value="$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-annotations/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_22" default="true" project-jdk-name="22" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

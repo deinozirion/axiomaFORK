@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.ezylang/EvalEx/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.ezylang/EvalEx/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-annotations/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-annotations/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-databind/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.fasterxml.jackson.core/jackson-databind/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.github.quickhull3d/quickhull3d/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.github.quickhull3d/quickhull3d/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.google.errorprone/error_prone_annotations/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.harium.storage/kdtree/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.harium.storage/kdtree/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/com.mortennobel/java-image-scaling/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/io.leangen.geantyref/geantyref/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/io.leangen.geantyref/geantyref/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/org.antlr/antlr4-runtime/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/org.antlr/antlr4-runtime/src" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/org.apache.bcel/bcel" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/org.apache.bcel/bcel/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/org.apache.bcel/bcel/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/org.slf4j/slf4j-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/META-INF/maven/org.slf4j/slf4j-api/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
